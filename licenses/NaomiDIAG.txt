@@ -1,0 +1,25 @@
+NAOMI ROM Dumper — BIOS / ROM Dumper / common
+Copyright (c) 2026 pomegd (original contributions and modifications)
+SPDX-License-Identifier: GPL-3.0-only
+
+Upstream reference: NaomiDIAG by Guimli and contributors
+https://github.com/Guimli/NaomiDIAG/tree/5975477dbd97e4a3100e23db0ced097b1f6e2963
+License: GNU General Public License version 3 (see GPL-3.0.txt).
+The upstream contributors retain copyright in their contributions.
+
+Modifications by pomegd, 2026-12-30
+The reset and bus timing sequences (src/crt0.S), video and memory setup
+(src/pvr.c, src/hw.h, src/sdram.c), and Maple and MIE handling
+(src/maple.c, src/mie_prog.z80) were used as references for this port.
+The implementation generates SH-4 code in Python, targets NAOMI 1,
+uses a reduced MIE program, and starts the embedded ROM Dumper directly
+from SDRAM. The sources are in loader/, bios/, common/ and apps/rom_dumper/.
+
+You may redistribute and modify these GPL-covered parts under the terms
+of the GNU General Public License version 3. They are provided WITHOUT
+ANY WARRANTY, including the implied warranties of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE, to the extent permitted by law.
+
+Corresponding source for version 0.9.0:
+https://github.com/pomegd/naomi_rom_dumper/tree/v0.9.0
+Build instructions: README.md

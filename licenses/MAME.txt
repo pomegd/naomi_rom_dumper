@@ -1,0 +1,18 @@
+MAME 0.289 (mame0289) — NAOMI ROM definitions
+https://github.com/mamedev/mame/blob/mame0289/src/mame/sega/naomi.cpp
+
+// license:LGPL-2.1+
+// copyright-holders: Samuele Zannoli, R. Belmont, ElSemi, David Haywood, Angelo Salese, Olivier Galibert, MetalliC
+// thanks-to: CaH4e3, Deunan Knute, Stefanos Kornilios Mitsis Poiiitidis, Guru, Psyman, ZeZu
+
+The source file specifies GNU LGPL version 2.1 or later (LGPL-2.1+).
+See LGPL-2.1.txt. The original copyright holders retain their rights.
+
+GUI/config/mame_naomi.json is a filtered and reformatted catalog of
+MAME 0.289 -listxml output, prepared by pomegd for NAOMI ROM Dumper
+(2026-12-30). It includes cartridge identifiers, titles, board types,
+file names, sizes, offsets, checksums, dump status and PIC file names.
+No MAME executable or game ROM contents are included.
+To regenerate the catalog, see tools/mame_catalog.py in the source tree.
+Any copyrightable material from naomi.cpp retained in this catalog is
+provided under LGPL-2.1-or-later, without warranty.

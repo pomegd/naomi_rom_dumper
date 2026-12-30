@@ -1,0 +1,13 @@
+/build/
+/dumps/
+/preview/
+/temp/
+__pycache__/
+*.py[cod]
+.venv/
+*.bin
+*.zip
+*.uf2
+*.rom
+*.chd
+.env

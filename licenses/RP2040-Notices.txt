@@ -1,0 +1,123 @@
+RP2040 bridge — third-party notices
+
+Raspberry Pi Pico SDK 2.2.0
+https://github.com/raspberrypi/pico-sdk/tree/a1438dff1d38bd9c65dbd693f0e5db4b9ae91779
+See PicoSDK.txt for the BSD-3-Clause terms. Additional file notices:
+
+Copyright (c) 2019-2021 Raspberry Pi (Trading) Ltd.
+Copyright (c) 2020 Raspberry Pi (Trading) Ltd.
+Copyright (c) 2021 Raspberry Pi (Trading) Ltd.
+Copyright (c) 2023 Raspberry Pi (Trading) Ltd.
+Copyright (c) 2024 Raspberry Pi (Trading) Ltd.
+Copyright (c) 2024 Raspberry Pi Ltd.
+Copyright (c) 2024 Stephen Street (stephen@redrocketcomputing.com).
+Copyright (c) 2025 Raspberry Pi (Trading) Ltd.
+
+TinyUSB 0.18.0 and the Pico SDK USB descriptors and configuration
+https://github.com/hathach/tinyusb/tree/86ad6e56c1700e85f1c5678607a762cfe3aa2f47
+See TinyUSB.txt for the upstream license. Additional MIT notices:
+
+Copyright (c) 2019 Damien P. George
+Copyright (c) 2019 Ha Thach (tinyusb.org)
+Copyright (c) 2019 Nathan Conrad
+Copyright (c) 2019 Sylvain Munaut <tnt@246tNt.com>
+Copyright (c) 2020 Damien P. George
+Copyright (c) 2020 Jacob Berg Potter
+Copyright (c) 2020 Peter Lawrence
+Copyright (c) 2020 Raspberry Pi (Trading) Ltd.
+Copyright (c) 2020 Reinhard Panhuber - rework to unmasked pointers
+Copyright (c) 2020 Reinhard Panhuber, Jerzy Kasenberg
+Copyright (c) 2021 Ha Thach (tinyusb.org) for Double Buffered
+Copyright (c) 2021 Koji KITAYAMA
+Copyright (c) 2021 XMOS LIMITED
+Copyright (c) 2021, Ha Thach (tinyusb.org)
+Copyright (c) 2022, Ha Thach (tinyusb.org)
+Copyright (c) 2023 HiFiPhile
+Copyright (c) 2024 Hardy Griech
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+Pico SDK pico_printf (printf.c and printf.h)
+
+///////////////////////////////////////////////////////////////////////////////
+// \author (c) Marco Paland (info@paland.com)
+//             2014-2019, PALANDesign Hannover, Germany
+//
+// \license The MIT License (MIT)
+//
+// Permission is hereby granted, free of charge, to any person obtaining a copy
+// of this software and associated documentation files (the "Software"), to deal
+// in the Software without restriction, including without limitation the rights
+// to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+// copies of the Software, and to permit persons to whom the Software is
+// furnished to do so, subject to the following conditions:
+//
+// The above copyright notice and this permission notice shall be included in
+// all copies or substantial portions of the Software.
+//
+// THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+// IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+// FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+// AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+// LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+// OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+// THE SOFTWARE.
+//
+
+Arm GNU Toolchain 12.2 MPACBTI-Rel1
+
+Newlib 4.3.0 (libg.a): see Newlib.txt for the collection of notices.
+https://github.com/mirror/newlib-cygwin/blob/newlib-4.3.0/COPYING.NEWLIB
+
+GCC 12.2.1 (libgcc.a and libstdc++.a)
+See GPL-3.0.txt and GCC-Runtime-Exception.txt for GCC runtime components
+covered by the GCC Runtime Library Exception 3.1.
+https://github.com/gcc-mirror/gcc/blob/releases/gcc-12.2.0/COPYING.RUNTIME
+
+GCC libiberty cp-demangle.c (linked through libstdc++.a)
+/* Demangler for g++ V3 ABI.
+   Copyright (C) 2003-2022 Free Software Foundation, Inc.
+   Written by Ian Lance Taylor <ian@wasabisystems.com>.
+
+   This file is part of the libiberty library, which is part of GCC.
+
+   This file is free software; you can redistribute it and/or modify
+   it under the terms of the GNU General Public License as published by
+   the Free Software Foundation; either version 2 of the License, or
+   (at your option) any later version.
+
+   In addition to the permissions in the GNU General Public License, the
+   Free Software Foundation gives you unlimited permission to link the
+   compiled version of this file into combinations with other programs,
+   and to distribute those combinations without any restriction coming
+   from the use of this file.  (The General Public License restrictions
+   do apply in other respects; for example, they cover modification of
+   the file, and distribution when not linked into a combined
+   executable.)
+
+   This program is distributed in the hope that it will be useful,
+   but WITHOUT ANY WARRANTY; without even the implied warranty of
+   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+   GNU General Public License for more details.
+
+   You should have received a copy of the GNU General Public License
+   along with this program; if not, write to the Free Software
+   Foundation, Inc., 51 Franklin Street - Fifth Floor, Boston, MA 02110-1301, USA. 
+*/
